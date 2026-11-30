@@ -1,0 +1,6 @@
+"fqdn","ip","asn","ip_prefix","owner","cc"
+"google3.fr","","","","",""
+"katespade-fr.fr","172.67.209.117","13335","172.67.208.0/20","CLOUDFLARENET - Cloudflare, Inc., US","US"
+"orange-ext.fr","46.30.211.38","51468","46.30.208.0/21","ONECOM - One.com A/S, DK","DK"
+"parfumoinscher.fr","217.160.0.242","8560","217.160.0.0/16","IONOS-AS - IONOS SE, DE","DE"
+"playstationinternational.fr","217.160.0.191","8560","217.160.0.0/16","IONOS-AS - IONOS SE, DE","DE"
