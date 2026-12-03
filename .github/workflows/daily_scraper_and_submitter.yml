@@ -1,9 +1,9 @@
 name: Daily scraping and submitting
 
 on: 
-  #workflow_dispatch
-  schedule:
-    - cron:  '30 00 * * *'
+  workflow_dispatch
+  # schedule:
+  #   - cron:  '30 00 * * *'
 
 permissions:
   contents: write
