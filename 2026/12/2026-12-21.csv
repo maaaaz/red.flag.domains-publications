@@ -1,0 +1,5 @@
+"fqdn","ip","asn","ip_prefix","owner","cc"
+"abonnement-status.fr","217.160.0.183","8560","217.160.0.0/16","IONOS-AS - IONOS SE, DE","DE"
+"ameli-remb.fr","216.198.79.1","16509","216.198.79.0/24","AMAZON-02 - Amazon.com, Inc., US","US"
+"financesgouvunity.fr","","","","",""
+"super-u-cooperative.fr","2.57.91.91","47583","2.57.91.0/24","AS-HOSTINGER - Hostinger Operations UAB, LT","LT"
