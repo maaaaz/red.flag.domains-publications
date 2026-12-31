@@ -1,0 +1,5 @@
+"fqdn","ip","asn","ip_prefix","owner","cc"
+"blueairsfrance.fr","172.67.137.213","13335","172.67.128.0/20","CLOUDFLARENET - Cloudflare, Inc., US","US"
+"bottes-mi-mollet.fr","23.227.38.65","13335","23.227.38.0/23","CLOUDFLARENET - Cloudflare, Inc., US","CA"
+"bottines-compensees.fr","23.227.38.65","13335","23.227.38.0/23","CLOUDFLARENET - Cloudflare, Inc., US","CA"
+"goldenoutlet.fr","23.227.38.69","13335","23.227.38.0/23","CLOUDFLARENET - Cloudflare, Inc., US","CA"
