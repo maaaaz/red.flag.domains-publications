@@ -1,0 +1,5 @@
+"fqdn","ip","asn","ip_prefix","owner","cc"
+"casineia-casino.fr","172.67.202.201","13335","172.67.192.0/20","CLOUDFLARENET - Cloudflare, Inc., US","US"
+"casino-julius.fr","95.211.45.3","60781","95.211.0.0/16","LEASEWEB-NL-AMS-01 - LeaseWeb Netherlands B.V., NL","NL"
+"casinozers.fr","176.123.0.199","200019","176.123.0.0/24","AlexHost - ALEXHOST S.R.L., MD","MD"
+"lcl-administration.fr","217.160.0.72","8560","217.160.0.0/16","IONOS-AS - IONOS SE, DE","DE"
